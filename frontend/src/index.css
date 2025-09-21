@@ -1,0 +1,28 @@
+/* Add some global styles for better drag and drop experience */
+.dragging {
+  cursor: grabbing !important;
+}
+
+/* Smooth transitions for drag operations */
+* {
+  transition: transform 0.2s ease-in-out;
+}
+
+/* Custom scrollbar for better UX */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
